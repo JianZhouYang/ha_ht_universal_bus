@@ -1,0 +1,18 @@
+send_cmd:
+  name: 发送命令
+  description: 向总线设备发送命令
+  fields:
+    config_entry_id:
+      name: 配置条目
+      description: 目标配置条目
+      required: true
+      selector:
+        config_entry:
+          integration: ht_universal_bus
+    cmd:
+      name: 命令值
+      description: 要下发的命令(16进制字串)
+      required: true
+      example: "AABBCC1122"
+      selector:
+        text:

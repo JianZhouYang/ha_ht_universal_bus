@@ -1,0 +1,66 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Device is already configured"
+        },
+        "error": {
+            "cannot_connect": "Failed to connect",
+            "invalid_auth": "Invalid authentication",
+            "unknown": "Unexpected error"
+        },
+        "flow_title": "Bellavim Universal PLC Create",
+        "step": {
+            "user": {
+                "data": {
+                    "baud_rate": "Baud rate",
+                    "bus_id": "Bus id",
+                    "check_digit": "Check digit",
+                    "connection_type": "Connection type",
+                    "data_bit": "Data bit",
+                    "ip": "HTBus ip",
+                    "port": "HTBus port",
+                    "serial_port": "Serial port",
+                    "sname": "Name",
+                    "stop_bit": "Stop bit"
+                },
+                "description": "Bellavim Universal PLC Create",
+                "title": "Bellavim Universal PLC"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "baud_rate": "Baud rate",
+                    "bus_id": "Bus id",
+                    "check_digit": "Check digit",
+                    "connection_type": "Connection type",
+                    "data_bit": "Data bit",
+                    "ip": "HTBus ip",
+                    "port": "HTBus port",
+                    "serial_port": "Serial port",
+                    "sname": "Name",
+                    "stop_bit": "Stop bit"
+                },
+                "description": "Additional Honeywell config options. Temperatures are set in Fahrenheit."
+            }
+        }
+    },
+    "services": {
+        "send_cmd": {
+            "description": "Send a command to a bus device (send_cmd), hex string.",
+            "fields": {
+                "cmd": {
+                    "description": "Hex command to send",
+                    "name": "Command"
+                },
+                "config_entry_id": {
+                    "description": "Target config entry",
+                    "name": "Config entry"
+                }
+            },
+            "name": "Send command"
+        }
+    }
+}

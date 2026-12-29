@@ -1,0 +1,66 @@
+{
+  "config": {
+    "flow_title":"创建Bellavim Universal PLC",
+    "step": {
+      "user": {
+        "data": {
+          "sname": "名称",
+          "ip": "服务IP",
+          "port": "服务端口",
+          "bus_id": "子网ID",
+          "connection_type":"通信方式",
+          "serial_port":"串口端口",
+          "check_digit":"校验位",
+          "data_bit":"数据位",
+          "stop_bit":"停止位",
+          "baud_rate":"波特率"
+        },
+        "description": "创建Bellavim Universal PLC",
+        "title":"Bellavim Universal PLC"
+      }
+    },
+    "error": {
+      "cannot_connect": "[%key:common::config_flow::error::cannot_connect%]",
+      "invalid_auth": "[%key:common::config_flow::error::invalid_auth%]",
+      "unknown": "[%key:common::config_flow::error::unknown%]"
+    },
+    "abort": {
+      "already_configured": "[%key:common::config_flow::abort::already_configured_device%]"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "sname": "名称",
+          "ip": "服务IP",
+          "port": "服务端口",
+          "bus_id": "子网ID",
+          "connection_type":"通信方式",
+          "serial_port":"串口端口",
+          "check_digit":"校验位",
+          "data_bit":"数据位",
+          "stop_bit":"停止位",
+          "baud_rate":"波特率"
+        },
+        "description": "Additional Honeywell config options. Temperatures are set in Fahrenheit."
+      }
+    }
+  },
+  "services": {
+    "send_cmd": {
+      "name": "发送命令",
+      "description": "向总线设备发送命令 (send_cmd)，16进制字串",
+      "fields": {
+        "config_entry_id": {
+          "name": "配置条目",
+          "description": "目标配置条目"
+        },
+        "cmd": {
+          "name": "命令值",
+          "description": "要下发的命令(16进制字串)"
+        }
+      }
+    }
+  }
+}
